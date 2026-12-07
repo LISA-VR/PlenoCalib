@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   <!-- Primary Meta Tags -->
-  <meta name="title" content="Pattern and Subaperture-free Calibration of Plenoptic 2.0 Cameras - Sarah Fachada, Daniele Bonatto, Gauthier Lafruit, Mehrdad Teratani">
-  <meta name="description" content="This paper presents a new calibration method for the focused plenoptic cameras that do not rely on subaperture view images and on calibration patterns....">
-  <meta name="author" content="Sarah Fachada, Daniele Bonatto, Gauthier Lafruit, Mehrdad Teratani">
+  <meta name="title" content="Calibration of Plenoptic 2.0 Cameras - LISA-VR">
+  <meta name="description" content="Pattern-free calibration of plenoptic 2.0 cameras in the subaperture and micro-image domains, and calibration of the subaperture views of plenoptic camera arrays.">
+  <meta name="author" content="Sarah Fachada, Daniele Bonatto, Armand Losfeld, Takanori Senoh, Gauthier Lafruit, Mehrdad Teratani">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="LISA-VR, Université Libre de Bruxelles">
-  <meta property="og:title" content="Pattern and Subaperture-free Calibration of Plenoptic 2.0 Cameras">
-  <meta property="og:description" content="This paper presents a new calibration method for the focused plenoptic cameras that do not rely on subaperture view images and on calibration patterns....">
+  <meta property="og:title" content="Calibration of Plenoptic 2.0 Cameras">
+  <meta property="og:description" content="Pattern-free calibration of plenoptic 2.0 cameras in the subaperture and micro-image domains, and calibration of the subaperture views of plenoptic camera arrays.">
   <meta property="og:url" content="https://lisa-vr.github.io/PlenoCalib/">
 
   <!-- Academic/Research Specific -->
@@ -29,7 +29,7 @@
   <meta name="citation_pdf_url" content="https://dipot.ulb.ac.be/dspace/bitstream/2013/378033/3/postprint.pdf">
 
   <meta name="theme-color" content="#2563eb">
-  <title>Pattern and Subaperture-free Calibration of Plenoptic 2.0 Cameras</title>
+  <title>Calibration of Plenoptic 2.0 Cameras</title>
 
   <link rel="icon" type="image/png" href="static/images/favicon-ulb.png">
   <link rel="apple-touch-icon" href="static/images/favicon-ulb.png">
@@ -61,6 +61,18 @@
   <script defer src="static/js/fontawesome.all.min.js"></script>
   <script defer src="static/js/index.js"></script>
   
+  <style>
+    .paper-column { display: flex; flex-direction: column; justify-content: flex-start; }
+    .hero .hero-body { padding-top: 5.5rem; }
+    @media (min-width: 1024px) { .paper-column .publication-title { min-height: 5.2em; } }
+    @media (min-width: 1024px) { .paper-authors { min-height: 5.5em; } }
+    .paper-tag { font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.05em; margin-bottom: 0.75rem; }
+    .paper-tag a, .content a.text-link { color: #2563eb; text-decoration: underline; }
+    .abstract-text { font-size: 0.92rem; }
+    .equation { overflow-x: auto; overflow-y: hidden; margin-bottom: 1.25rem; }
+  </style>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
 </head>
 <body>
 
@@ -171,147 +183,218 @@
   <main id="main-content">
   <section class="hero">
     <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Pattern and Subaperture-free Calibration of Plenoptic 2.0 Cameras</h1>
-            <div class="is-size-5 publication-authors">
-              <span class="author-block"><a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Fachada</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-6502-5354" target="_blank">Daniele Bonatto</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0002-2349-1936" target="_blank">Gauthier Lafruit</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-9332-1409" target="_blank">Mehrdad Teratani</a></span>
-            </div>
-            <div class="is-size-5 publication-authors">
-              <span class="author-block">Laboratory of Image Synthesis and Analysis (LISA), Université Libre de Bruxelles (ULB), Belgium<br><a href="https://doi.org/10.1109/EUVIP61797.2024.10772970" target="_blank">European Workshop on Visual Information Processing (EUVIP), 2024</a></span>
-            </div>
-            <div class="column has-text-centered">
-              <div class="publication-links">
-              <span class="link-block">
-                <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/378033/3/postprint.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Paper</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Supplementary (Coming Soon)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Poster (Coming Soon)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fab fa-github"></i></span>
-                  <span>Code (Coming Soon)</span>
-                </a>
-              </span>
-              </div>
-            </div>
-          </div>
+      <div class="container is-max-widescreen has-text-centered">
+        <div class="columns is-desktop">
+      <div class="column paper-column">
+        <p class="paper-tag"><a href="#subaperture">Subaperture domain</a></p>
+        <h1 class="title is-4 publication-title">Pattern-free Plenoptic 2.0 Camera Calibration</h1>
+        <div class="publication-authors paper-authors">
+          <span class="author-block"><a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Fachada</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-6502-5354" target="_blank">Daniele Bonatto</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-6923-3206" target="_blank">Armand Losfeld</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0002-2349-1936" target="_blank">Gauthier Lafruit</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-9332-1409" target="_blank">Mehrdad Teratani</a></span>
         </div>
+        <p><a href="https://doi.org/10.1109/MMSP55362.2022.9949312" target="_blank">MMSP 2022</a></p>
+        <div class="publication-links">
+          <span class="link-block">
+            <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/352469/3/MMSP2022_pattern_free_calibration_postprint.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <span class="icon"><i class="fas fa-file-pdf"></i></span>
+              <span>Paper</span>
+            </a>
+          </span>
+        </div>
+      </div>
+      <div class="column paper-column">
+        <p class="paper-tag"><a href="#micro-image">Micro-image domain</a></p>
+        <h1 class="title is-4 publication-title">Pattern and Subaperture-free Calibration of Plenoptic 2.0 Cameras</h1>
+        <div class="publication-authors paper-authors">
+          <span class="author-block"><a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Fachada</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-6502-5354" target="_blank">Daniele Bonatto</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0002-2349-1936" target="_blank">Gauthier Lafruit</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-9332-1409" target="_blank">Mehrdad Teratani</a></span>
+        </div>
+        <p><a href="https://doi.org/10.1109/EUVIP61797.2024.10772970" target="_blank">EUVIP 2024</a></p>
+        <div class="publication-links">
+          <span class="link-block">
+            <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/378033/3/postprint.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <span class="icon"><i class="fas fa-file-pdf"></i></span>
+              <span>Paper</span>
+            </a>
+          </span>
+        </div>
+      </div>
+      <div class="column paper-column">
+        <p class="paper-tag"><a href="#camera-array">Subaperture views of camera arrays</a></p>
+        <h1 class="title is-4 publication-title">A Calibration Method for Subaperture Views of Plenoptic 2.0 Camera Arrays</h1>
+        <div class="publication-authors paper-authors">
+          <span class="author-block"><a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Fachada</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-6923-3206" target="_blank">Armand Losfeld</a>,</span>
+          <span class="author-block">Takanori Senoh,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0002-2349-1936" target="_blank">Gauthier Lafruit</a>,</span>
+          <span class="author-block"><a href="https://orcid.org/0000-0001-9332-1409" target="_blank">Mehrdad Teratani</a></span>
+        </div>
+        <p><a href="https://doi.org/10.1109/MMSP53017.2021.9733556" target="_blank">MMSP 2021</a></p>
+        <div class="publication-links">
+          <span class="link-block">
+            <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/331062/3/MMSP2021_preprint_dipot.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <span class="icon"><i class="fas fa-file-pdf"></i></span>
+              <span>Paper</span>
+            </a>
+          </span>
+        </div>
+      </div>
+        </div>
+        <p>Laboratory of Image Synthesis and Analysis (LISA), Université Libre de Bruxelles (ULB), Belgium</p>
       </div>
     </div>
   </section>
 
 <!-- Paper abstract -->
 <section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <p>This paper presents a new calibration method for the focused plenoptic cameras that do not rely on subaperture view images and on calibration patterns. Given a single view captured with a plenoptic camera, and the key distances of the scene with a few millimeters incertitude, we retrieve the principal internal camera parameters of the camera, using micro-disparities across its micro-images. Such a method allows calibration of datasets that are provided without calibration values or calibration images and, by bypassing the step of subaperture view extraction, avoids errors due to reconstruction artifacts. We compare our method to a subaperture-free pattern-based method and a subaperture-based pattern-free method on synthetic and natural datasets, showing reliable results.</p>
-        </div>
+  <div class="container is-max-widescreen">
+    <h2 class="title is-3 has-text-centered">Abstracts</h2>
+    <div class="columns is-desktop">
+      <div class="column">
+        <h3 class="title is-5 has-text-centered">MMSP 2022</h3>
+        <div class="content abstract-text"><p>The plenoptic 2.0 camera is a light field acquisition system consisting of a main lens and a micro-lens array (MLA) at a non-focal distance of the main lens. While it allows to retrieve the geometry of the scene, the distances between the main lens, the MLA and the sensor are usually unknown. Therefore, the use cases for plenoptic cameras stay limited while they have more potential applications such as virtual reality, provided that their camera parameters are precisely known. In this paper, we present a pattern-free calibration method to retrieve the plenoptic camera’s intrinsic parameters from the rendered subaperture images, i.e. the distance from main lens to the MLA and sensor, the focal length and the principal point. The proposed method utilises the relation between scene’s distances, i.e. depth, and the subaperture images’ micro-disparities, which contains information about the camera parameters. To the best of our knowledge, it is the first pattern-free calibration method for plenoptic 2.0 cameras. We compare the parameters obtained using our method applied to subaperture images rendered from three different software tools (Plenoptic Toolbox, Reference Lenslet content Convertor, and Lenslet to Multiview) with an open-source pattern-based method (Compote). The proposed pattern-free calibration method has consistent camera parameters with the traditional pattern-based calibration method. We therefore reliably obtain the intrinsic parameters of any plenoptic camera from its captured images, even in the absence of any calibration pattern.</p></div>
+      </div>
+      <div class="column">
+        <h3 class="title is-5 has-text-centered">EUVIP 2024</h3>
+        <div class="content abstract-text"><p>This paper presents a new calibration method for the focused plenoptic cameras that do not rely on subaperture view images and on calibration patterns. Given a single view captured with a plenoptic camera, and the key distances of the scene with a few millimeters incertitude, we retrieve the principal internal camera parameters of the camera, using micro-disparities across its micro-images. Such a method allows calibration of datasets that are provided without calibration values or calibration images and, by bypassing the step of subaperture view extraction, avoids errors due to reconstruction artifacts. We compare our method to a subaperture-free pattern-based method and a subaperture-based pattern-free method on synthetic and natural datasets, showing reliable results.</p></div>
+      </div>
+      <div class="column">
+        <h3 class="title is-5 has-text-centered">MMSP 2021</h3>
+        <div class="content abstract-text"><p>We present a novel methodology to precisely calibrate the subaperture views of an array of plenoptic 2.0 cameras. Such cameras consist of a micro lens array, and the image captured through them is a lenslet image that can be converted to a dense set of pinhole views, the so-called subaperture images. This camera array provides several dense multiview images at some sparse points of 3D space. To find the relative position of those views, simply using structure-from-motion creates misalignments due to the small disparities within each set. Additionally, a traditional calibration using calibration patterns will also fail due to the complicated objectives of plenoptic 2.0 cameras and artifacts when they are converted to subaperture views. In this paper, we propose two calibration steps (a) to register the sparse central subaperture views using Structure-from-Motion which makes it robust to artifacts in the subaperture views, and (b) to register all dense multiview sets per plenoptic camera using camera’s lenses specifications, disparity and distance to the scene. These two steps are followed by a novel merging process of the former registrations, to achieve precise calibration parameters for all the subaperture views of the multi-plenoptic array. Experimental results objectively and subjectively demonstrate high accuracy of the calibration. We show a 10% smaller reprojection error than using a naive structure-from-motion approach and verify that our method is suitable for high precision view synthesis applications such as virtual reality and holography.</p></div>
       </div>
     </div>
   </div>
 </section>
 <!-- End paper abstract -->
 
-<!-- Related publications -->
 <section class="section">
-  <div class="container is-max-desktop">
-    <h2 class="title is-3 has-text-centered">Related Publications</h2>
-        <div class="box">
-          <h3 class="title is-5">Pattern-free Plenoptic 2.0 Camera Calibration</h3>
-          <p class="publication-authors"><span class="author-block"><a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Fachada</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-6502-5354" target="_blank">Daniele Bonatto</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-6923-3206" target="_blank">Armand Losfeld</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0002-2349-1936" target="_blank">Gauthier Lafruit</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-9332-1409" target="_blank">Mehrdad Teratani</a></span></p>
-          <p><a href="https://doi.org/10.1109/MMSP55362.2022.9949312" target="_blank">IEEE International Workshop on Multimedia Signal Processing (MMSP), 2022</a></p>
-          <div class="content has-text-justified"><p>The plenoptic 2.0 camera is a light field acquisition system consisting of a main lens and a micro-lens array (MLA) at a non-focal distance of the main lens. While it allows to retrieve the geometry of the scene, the distances between the main lens, the MLA and the sensor are usually unknown. Therefore, the use cases for plenoptic cameras stay limited while they have more potential applications such as virtual reality, provided that their camera parameters are precisely known. In this paper, we present a pattern-free calibration method to retrieve the plenoptic camera’s intrinsic parameters from the rendered subaperture images, i.e. the distance from main lens to the MLA and sensor, the focal length and the principal point. The proposed method utilises the relation between scene’s distances, i.e. depth, and the subaperture images’ micro-disparities, which contains information about the camera parameters. To the best of our knowledge, it is the first pattern-free calibration method for plenoptic 2.0 cameras. We compare the parameters obtained using our method applied to subaperture images rendered from three different software tools (Plenoptic Toolbox, Reference Lenslet content Convertor, and Lenslet to Multiview) with an open-source pattern-based method (Compote). The proposed pattern-free calibration method has consistent camera parameters with the traditional pattern-based calibration method. We therefore reliably obtain the intrinsic parameters of any plenoptic camera from its captured images, even in the absence of any calibration pattern.</p></div>
-          <div class="publication-links">
-              <span class="link-block">
-                <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/352469/3/MMSP2022_pattern_free_calibration_postprint.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Paper</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Supplementary (Coming Soon)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Poster (Coming Soon)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fab fa-github"></i></span>
-                  <span>Code (Coming Soon)</span>
-                </a>
-              </span>
-          </div>
-        </div>
-        <div class="box">
-          <h3 class="title is-5">A Calibration Method for Subaperture Views of Plenoptic 2.0 Camera Arrays</h3>
-          <p class="publication-authors"><span class="author-block"><a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Fachada</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-6923-3206" target="_blank">Armand Losfeld</a>,</span>
-              <span class="author-block">Takanori Senoh,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0002-2349-1936" target="_blank">Gauthier Lafruit</a>,</span>
-              <span class="author-block"><a href="https://orcid.org/0000-0001-9332-1409" target="_blank">Mehrdad Teratani</a></span></p>
-          <p><a href="https://doi.org/10.1109/MMSP53017.2021.9733556" target="_blank">IEEE International Workshop on Multimedia Signal Processing (MMSP), 2021</a></p>
-          <div class="content has-text-justified"><p>We present a novel methodology to precisely calibrate the subaperture views of an array of plenoptic 2.0 cameras. Such cameras consist of a micro lens array, and the image captured through them is a lenslet image that can be converted to a dense set of pinhole views, the so-called subaperture images. This camera array provides several dense multiview images at some sparse points of 3D space. To find the relative position of those views, simply using structure-from-motion creates misalignments due to the small disparities within each set. Additionally, a traditional calibration using calibration patterns will also fail due to the complicated objectives of plenoptic 2.0 cameras and artifacts when they are converted to subaperture views. In this paper, we propose two calibration steps (a) to register the sparse central subaperture views using Structure-from-Motion which makes it robust to artifacts in the subaperture views, and (b) to register all dense multiview sets per plenoptic camera using camera’s lenses specifications, disparity and distance to the scene. These two steps are followed by a novel merging process of the former registrations, to achieve precise calibration parameters for all the subaperture views of the multi-plenoptic array. Experimental results objectively and subjectively demonstrate high accuracy of the calibration. We show a 10% smaller reprojection error than using a naive structure-from-motion approach and verify that our method is suitable for high precision view synthesis applications such as virtual reality and holography.</p></div>
-          <div class="publication-links">
-              <span class="link-block">
-                <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/331062/3/MMSP2021_preprint_dipot.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Paper</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Supplementary (Coming Soon)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Poster (Coming Soon)</span>
-                </a>
-              </span>
-              <span class="link-block">
-                <a class="external-link button is-normal is-rounded is-dark" aria-disabled="true" style="cursor: default; opacity: 0.6">
-                  <span class="icon"><i class="fab fa-github"></i></span>
-                  <span>Code (Coming Soon)</span>
-                </a>
-              </span>
-          </div>
-        </div>
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 has-text-centered">Three Calibration Problems</h2>
+    <div class="table-container">
+      <table class="table is-narrow is-bordered" style="margin: 0 auto; width: auto">
+        <thead><tr><th></th><th>MMSP 2022</th><th>EUVIP 2024</th><th>MMSP 2021</th></tr></thead>
+        <tbody>
+          <tr><th>Calibrates</th><td>the plenoptic camera</td><td>the plenoptic camera</td><td>the subaperture views of a camera array</td></tr>
+          <tr><th>Works on</th><td>subaperture views</td><td>micro-images</td><td>subaperture views</td></tr>
+          <tr><th>Calibration pattern</th><td>none</td><td>none</td><td>none</td></tr>
+          <tr><th>Output</th><td>internal parameters</td><td>internal parameters</td><td>camera parameters of every view</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
-<!-- End related publications -->
+
+<section class="section pt-0" id="model">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 has-text-centered">Common Basis: the Plenoptic 2.0 Camera</h2>
+    <p class="has-text-justified">A plenoptic 2.0 camera places a micro-lens array (MLA) between the main lens, of focal length <em>F</em>, and the sensor. The main lens forms a virtual image of the scene, which each micro-lens re-images on the sensor as a small micro-image. The unknowns are the distance from the main lens to the MLA, written <em>F</em> + <em>e</em> + <em>t</em> (the offset from the focal plane is also written <em>M</em> = <em>e</em> + <em>t</em>), and the distance <em>s</em> from the MLA to the sensor.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/optical_system.png" alt="Optical system of a plenoptic 2.0 camera with the main lens, micro-lens and sensor" style="width: 100%; max-width: 900px" loading="lazy">
+      <figcaption>Optical system: main lens, micro-lens, sensor, and the nearest and farthest objects of the scene.</figcaption>
+    </figure>
+    <p class="has-text-justified">With the main lens focused at distance <em>X</em><sub>0</sub> and a micro-lens of focal length <em>f</em>, the thin lens equation gives</p>
+    <div class="equation">\[ e = \frac{F^2}{X_0 - F}, \qquad t = \frac{s f}{s - f}. \]</div>
+    <p class="has-text-justified">Neighbouring micro-lenses see a point from slightly different positions, so the resulting <em>micro-disparity</em> depends on both the depth of the point and the internal distances of the camera. Knowing a few distances in the scene is therefore enough to solve for the camera parameters, without any calibration pattern. This relation can be measured either between subaperture views or directly between micro-images.</p>
+  </div>
+</section>
+
+<section class="section hero is-light" id="subaperture">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 has-text-centered">Calibration in the Subaperture Domain</h2>
+    <p class="has-text-justified">The plenoptic image is first converted to subaperture views, the disparity is measured between them, and the camera parameters follow from the specifications of the camera and the disparity–depth correspondences. The micro-image diameter <em>D</em>, the micro-lens f-number <em>f<sub>N</sub></em>, <em>F</em> and the pixel size <em>p</em> are known.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/patches.png" alt="Patches of the micro-images assembled into subaperture views" style="width: 100%; max-width: 520px" loading="lazy">
+      <figcaption>Each <em>N</em>×<em>N</em> patch position in the micro-images forms one subaperture view.</figcaption>
+    </figure>
+    <p class="has-text-justified">The distance <em>q</em> between patches gives the angle <em>β</em> between two subaperture views:</p>
+    <div class="equation">\[ q = \frac{D' p \sin 45^\circ}{N}, \qquad \tan\beta = \frac{q}{s} = \frac{B}{F} = \frac{C}{e+t}, \qquad C = F\tan\alpha. \]</div>
+    <p class="has-text-justified">The baseline <em>B</em> and the convergence angle <em>α</em> follow from the disparities <em>D</em><sub>min</sub> and <em>D</em><sub>max</sub> of the farthest and nearest objects, at distances <em>X<sub>f</sub></em> and <em>X<sub>n</sub></em>, with <em>P</em> the pixel size of the subaperture views:</p>
+    <div class="equation">\[ B = \frac{P\,(D_{\max} - D_{\min})}{F\,(X_n^{-1} - X_f^{-1})}, \qquad \tan\alpha = \frac{B}{X_n} - \frac{D_{\max} P}{F}. \]</div>
+    <p class="has-text-justified">This yields <em>e</em> + <em>t</em>. The distance <em>s</em> can then be obtained in several ways, depending on what is known: from <em>q</em>, from the focus distance <em>X</em><sub>0</sub>, or from the aperture of the main lens.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/flowchart.png" alt="Flow chart to find e+t and s from the known parameters" style="width: 100%; max-width: 640px" loading="lazy">
+      <figcaption>How <em>e</em> + <em>t</em> (green) and <em>s</em> (blue) are found from the known quantities (red).</figcaption>
+    </figure>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/keplerian_galilean.png" alt="Keplerian and Galilean configurations of the micro-lenses" style="width: 100%; max-width: 640px" loading="lazy">
+      <figcaption>Keplerian (left) and Galilean (right) configurations, used to relate <em>s</em> to the main lens aperture.</figcaption>
+    </figure>
+    <h3 class="title is-4">Results</h3>
+    <p class="has-text-justified">The method is evaluated with a Raytrix R8 camera (<em>F</em> = 35 mm, f-number 4, focused at 700 mm) on subaperture views rendered with three tools: Plenoptic Toolbox (PT), Reference Lenslet content Convertor (RLC) and Lenslet to Multiview (LLMV). It is compared with the pattern-based method Compote, which uses a checkerboard.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/renderers.jpg" alt="Plenoptic image and central subaperture views rendered by the three tools" style="width: 100%; max-width: 560px" loading="lazy">
+      <figcaption>Plenoptic image and details of the central subaperture view of each tool.</figcaption>
+    </figure>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/results_st.png" alt="Estimated e+t and s for the Cube, Fujita and RabbitStamp datasets" style="width: 100%; max-width: 900px" loading="lazy">
+      <figcaption>Estimated <em>e</em> + <em>t</em> and <em>s</em> on the Cube, Fujita and RabbitStamp datasets.</figcaption>
+    </figure>
+    <p class="has-text-justified">The parameters are consistent with the pattern-based calibration (<em>e</em> + <em>t</em> = 1.45 mm and <em>s</em> = 0.241 mm on Cube), in particular with PT and RLC.</p>
+  </div>
+</section>
+
+<section class="section" id="micro-image">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 has-text-centered">Calibration in the Micro-image Domain</h2>
+    <p class="has-text-justified">The second method skips the conversion to subaperture views, and with it the errors caused by its reconstruction artifacts. It needs a single plenoptic image and the key distances of the scene, with a few millimeters of uncertainty.</p>
+    <p class="has-text-justified">The micro-lenses are modeled as pinhole cameras looking at the virtual scene formed by the main lens. A point <em>P</em> of the scene is imaged by the main lens in <em>P′</em>, and the micro-disparity between neighbouring micro-images is</p>
+    <div class="equation">\[ d = \frac{s\, D}{P'_z}, \]</div>
+    <p class="has-text-justified">with <em>D</em> the distance between micro-lenses and <em>P′<sub>z</sub></em> the distance between the virtual point and the MLA. Comparing the disparity of selected objects with their measured distance to the camera gives the internal parameters <em>M</em> and <em>s</em>.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/camera_model.png" alt="Camera model and relation between micro-disparity and virtual depth" style="width: 100%; max-width: 760px" loading="lazy">
+      <figcaption>Camera model (left) and relation between disparity and the depth of the virtual object (right).</figcaption>
+    </figure>
+    <p class="has-text-justified">The method is compared with a subaperture-free pattern-based method and with the subaperture-based pattern-free method above, on synthetic and natural datasets, and shows reliable results. This camera model is also the one used for <a href="https://lisa-vr.github.io/PlenoSync/" target="_blank" class="text-link">multi-plenoptic video</a> and for <a href="https://lisa-vr.github.io/PlenoSfM/" target="_blank" class="text-link">structure-from-motion</a> in the micro-image domain.</p>
+  </div>
+</section>
+
+<section class="section hero is-light" id="camera-array">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 has-text-centered">Calibrating the Subaperture Views of a Camera Array</h2>
+    <p class="has-text-justified">This work does not calibrate the plenoptic camera itself but the subaperture views obtained from an array of plenoptic 2.0 cameras: dense sets of views at a few sparse positions. Structure-from-motion alone misaligns the views of a set, because their disparities are very small.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/array_pipeline.jpg" alt="Pipeline from lenslet images to calibrated multi-subaperture views" style="width: 100%; max-width: 900px" loading="lazy">
+      <figcaption>(a) Conversion to subaperture views, (b) registration A, (c) registration B, (d) merging.</figcaption>
+    </figure>
+    <h3 class="title is-4">Registration A: between cameras</h3>
+    <p class="has-text-justified">The central subaperture views of all the cameras are registered with structure-from-motion (Colmap), which is robust to the artifacts of the subaperture views.</p>
+    <h3 class="title is-4">Registration B: within each camera</h3>
+    <p class="has-text-justified">The views of each set are registered from the lens specifications, the disparity and the distance to the scene, using the same relations between disparity and depth as above. The <em>j</em>-th view, at position (<em>h</em>, <em>v</em>) in the set, has the extrinsic matrix</p>
+    <div class="equation">\[ M^B_j = \begin{bmatrix} R(\alpha_h, \alpha_v) & (hB,\, vB,\, 0)^T \\ 0 \;\; 0 \;\; 0 & 1 \end{bmatrix}. \]</div>
+    <h3 class="title is-4">Merging</h3>
+    <p class="has-text-justified">The two registrations have different scales. The ratio between their depth maps, averaged over the valid pixels and over the views, gives the scale factor:</p>
+    <div class="equation">\[ r_i = \operatorname{Mean}_{p \,\in\, \text{valid}} \left( \frac{d^i_2(p)}{d^i_1(p)} \right), \qquad r = \operatorname{Mean}_i(r_i). \]</div>
+    <p class="has-text-justified">After scaling the positions of registration A by <em>r</em>, view <em>j</em> of camera <em>i</em> is given by</p>
+    <div class="equation">\[ M_{i,j} = M^A_i \times M^B_j. \]</div>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/array_merging.png" alt="Merging of the two registrations using depth maps" style="width: 100%; max-width: 640px" loading="lazy">
+    </figure>
+    <h3 class="title is-4">Results</h3>
+    <p class="has-text-justified">A Raytrix camera on an XYZ stage captures a 7×3 array with 1 cm steps, each lenslet image being converted into 5×5 views. The scene lies between 47 and 74 cm.</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/array_capture.jpg" alt="Capture conditions and XYZ stage" style="width: 100%; max-width: 640px" loading="lazy">
+    </figure>
+    <div class="table-container">
+      <table class="table is-narrow is-bordered" style="margin: 0 auto; width: auto">
+        <thead><tr><th>Registration</th><th>A (7×3)</th><th>B (5×5, proposed)</th><th>Complete A+B (proposed)</th><th>Complete A+SfM</th></tr></thead>
+        <tbody>
+          <tr><th>Reprojection error (pixels)</th><td>0.663</td><td>0.450</td><td><strong>0.714</strong></td><td>0.770</td></tr>
+          <tr><th>Number of images</th><td>21+7</td><td>25</td><td>525+175</td><td>525+175</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="has-text-justified">The calibration is also verified by view synthesis with the Reference View Synthesizer (RVS): 28.44 dB on average between cameras (registration A) and 36.89 dB within a set (registration B). Synthesizing all the views from the corners of the array confirms the consistency of the merged calibration (29.32 dB with lateral views as inputs, vs. 29.98 dB).</p>
+    <figure class="has-text-centered">
+      <img src="static/images/paper/array_views.jpg" alt="Ground truth and views synthesized with each calibration" style="width: 100%; max-width: 420px" loading="lazy">
+      <figcaption>Synthesized central view and details: ground truth, registration A, registration B and complete registration.</figcaption>
+    </figure>
+  </div>
+</section>
 
 <!-- Acknowledgments -->
 <section class="section" id="Acknowledgments">
